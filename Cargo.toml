@@ -1,0 +1,15 @@
+[package]
+name = "new-rust-os"
+version = "0.1.0"
+edition = "2024"
+default-run = "new-rust-os"
+
+[workspace]
+members = ["kernel"]
+
+[dependencies]
+ovmf-prebuilt = "0.2.7"
+
+[build-dependencies]
+kernel = { path = "kernel", artifact = "bin", target = "x86_64-unknown-none" }
+bootloader_api = "0.11.15"
