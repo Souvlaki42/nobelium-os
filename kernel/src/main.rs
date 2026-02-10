@@ -18,7 +18,6 @@ pub(crate) fn init_logger(buffer: &'static mut [u8], info: FrameBufferInfo) {
     log::info!("Hello, Kernel Mode!");
 }
 
-// TODO: std import in no std mode, I'll deal with it later
 #[panic_handler]
 fn panic(_info: &PanicInfo) -> ! {
     loop {}
