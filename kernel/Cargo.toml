@@ -11,6 +11,10 @@ bench = false
 [dependencies]
 bootloader_api = "0.11.15"
 bootloader-x86_64-common = "0.11.15"
-embedded-graphics = "0.8.1"
+embedded-graphics = "0.8.2"
 log = { version = "0.4.29", default-features = false }
 conquer-once = { version = "0.4.0", default-features = false }
+x86_64 = "0.15.4"
+pic8259 = "0.11.0"
+pc-keyboard = "0.8.0"
+spin = "0.10.0"
